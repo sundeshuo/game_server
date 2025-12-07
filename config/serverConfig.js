@@ -1,0 +1,29 @@
+export const MSG_TYPE = {
+    PING: 0X00,
+    REGISTER: 0x01,
+    LOGIN: 0x02,
+    GET_ACTOR: 0x05,
+    CREATE_ACTOR: 0x06,
+    ENTER_WORLD: 0x10,
+    TRANSFER: 0x11,
+    MOVE: 0x12,
+    ENTER_MAP: 0x13,
+    LEVEL_MAP: 0x14,
+    GET_PLAYER_INFO: 0x15
+}
+
+export const STATE_ID = {
+    REGISTER_SUCCESS: "201",
+    LOGIN_SUCCESS: "202",
+    GET_ACTORS_SUCCESS: "203",
+    CREATE_ACTOR_SUCCESS: "204",
+    ENTER_WORLD_SUCCESS: "205",
+    DB_ERR: "500",
+    USER_REPEAT: "601",
+    PASSWORD_INCORRECT: "602",
+    USER_NOT_EXIST: "603",
+    NO_LOGIN: "604",
+    USER_ONLINE: "605"
+}
+
+export const secret = "uY0rX8oM9jM6fA4n";
