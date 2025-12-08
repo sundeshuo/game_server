@@ -3,12 +3,24 @@ import mysql from 'mysql2/promise';
 export class DbManager {
     static pool = null;
 
+    // host: '223.109.142.166',
+    // port: '4457',
+    // user: 'sundeshuo',
+    // password: '2bkxYxEGNLape7Fa',
+    // database: 'test_server',
+
+    // host: '192.168.44.128',
+    // user: 'root',
+    // password: '123456',
+    // database: 'gamedb',
+
     static createPool() {
         this.pool = mysql.createPool({
-            host: '192.168.44.128',
-            user: 'root',
-            password: '123456',
-            database: 'gamedb',
+            host: '223.109.142.166',
+            port: '4457',
+            user: 'sundeshuo',
+            password: '2bkxYxEGNLape7Fa',
+            database: 'test_server',
             waitForConnections: true,
             connectionLimit: 10,
             maxIdle: 10, // max idle connections, the default value is the same as `connectionLimit`

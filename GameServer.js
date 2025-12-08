@@ -111,7 +111,8 @@ export class GameServer {
                 const info = {
                     uid: player.uid,
                     name: player.getActorName(),
-                    mapPos: player.getPosition()
+                    x: player.getPosition().x,
+                    y: player.getPosition().y,
                 }
                 data.push(info);
             }

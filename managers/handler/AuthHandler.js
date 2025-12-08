@@ -130,12 +130,12 @@ export async function createActor(player, data) {
  * @param gameServer{GameServer}
  */
 export function enterGame(player, data, gameServer) {
-    const {ws} = player;
+    const {ws, uid} = player;
     const {aid} = JSON.parse(data.toString('utf8'));
     const opcode = MSG_TYPE.ENTER_WORLD;
     player.setGameActor(aid);
     const stateId = STATE_ID.ENTER_WORLD_SUCCESS;
     const mapData = gameServer.getMapInfo(player);
     gameServer.joinMapRoom(player);
-    NetworkUtils.sendJson(ws, opcode, {stateId, mapData});
+    NetworkUtils.sendJson(ws, opcode, {stateId, uid, mapData});
 }
